@@ -1,6 +1,6 @@
 # Package Tracker for Gemini CLI
 
-Ask Gemini CLI about your parcels. This extension connects [Package Tracker](https://starthrop.com/en/package-tracker/) by Starthrop Dynamics — more than 1,100 carriers and national postal services in one tracking engine, in 39 languages, on Android, the web and the Chrome and Firefox extensions (iPhone and Apple Watch once Apple approves the version in review, the Edge extension once it leaves review, Apple TV coming soon) — to Gemini CLI through its remote MCP server.
+Ask Gemini CLI about your parcels. This extension connects [Package Tracker](https://starthrop.com/en/package-tracker/) by Starthrop Dynamics — more than 1,100 carriers and national postal services in one tracking engine, in 39 languages, on [iPhone, iPad and Apple Watch](https://apps.apple.com/app/id6826937786), [Android](https://play.google.com/store/apps/details?id=com.starthrop.packagetracker), the web and the Chrome and Firefox extensions (the Edge extension once it leaves review, Apple TV and Apple Vision Pro coming soon) — to Gemini CLI through its remote MCP server.
 
 ## What you can do
 

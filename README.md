@@ -4,15 +4,21 @@ Ask Gemini CLI about your parcels. This extension connects [Package Tracker](htt
 
 ## What you can do
 
-- **My deliveries** (`list_shipments`): which parcels are still on the way, with carrier, status and latest event. Read-only.
-- **Track my parcel** (`track_shipment`): the confirmed current status of one delivery, when it was last checked and a link to its full timeline. Read-only.
-- **Add tracking codes** (`add_shipments`): paste a shipping email or a list of codes; Gemini shows you a preview of the codes found and adds them only after you agree.
+The same tools as in Package Tracker for Claude and ChatGPT:
+
+- **My deliveries** (`list_shipments`): your parcels with carrier, status and latest event, plus the purchases still waiting for a tracking code.
+- **Track my parcel** (`track_shipment`): status and full history of one delivery, newest first, at the carrier's local time.
+- **Add tracking codes** (`add_shipments`): paste a shipping email or a list of codes; Gemini shows the codes found and adds them only after you agree.
+- **Bought, no code yet** (`add_purchase`, `list_purchases`, `add_tracking_to_purchase`, `delete_purchase`): save an order before the shop sends the tracking code, and add the code when it arrives. The purchase becomes a tracked delivery.
+- **Organise** (`rename_shipment`, `archive_shipment`, `unarchive_shipment`, `delete_shipment`): the same as in the app; deleting asks first.
+- **Check now and carrier** (`refresh_shipment`, `confirm_carrier`, `reject_carrier`): check a delivery with its carrier now, or choose the right carrier.
 
 Try:
 
 - "Which of my packages are still on the way?"
 - "What is the latest update on my AliExpress order?"
 - "Add the tracking numbers from this email: …"
+- "I bought an air fryer at El Corte Inglés; save it until the tracking code arrives."
 
 ## Install
 

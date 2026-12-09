@@ -47,7 +47,7 @@ gemini mcp add --transport http package-tracker https://package-tracker.starthro
 
 ## Privacy
 
-The assistant sees only your own account and deliveries — your profile, address, connections and settings when you ask — and never passwords, tokens of connected accounts, documents or proof-of-delivery images. Deleting the account stays in the app. Your conversations are handled by Google under its own terms. See the [Package Tracker privacy policy](https://starthrop.com/en/package-tracker/privacy/) and [terms of use](https://starthrop.com/en/package-tracker/terms/).
+The assistant only sees your own account when you ask: your deliveries, purchases, profile, address, connections and settings. It never sees passwords, tokens of connected accounts or documents. Deleting your account is only possible in the app. Your conversations with the assistant are handled by Google under its own terms. See the [Package Tracker privacy policy](https://starthrop.com/en/package-tracker/privacy/) and [terms of use](https://starthrop.com/en/package-tracker/terms/).
 
 To disconnect, open **Profile › Connections** in Package Tracker and choose **Disconnect**, or uninstall the extension with `gemini extensions uninstall package-tracker`.
 

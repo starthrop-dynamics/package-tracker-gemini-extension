@@ -10,6 +10,8 @@ Deliveries:
 - `refresh_shipment`: checks one delivery with its carrier now.
 - `confirm_carrier`, `reject_carrier`: choose or reject the carrier of a delivery.
 - `delete_shipment`: two steps (a preview with `confirmation_id`, then the confirmation). It stops tracking and does not cancel the order.
+- `get_shipment_postcode_status`: whether a delivery's carrier needs the recipient's postcode; `label_postcode_needed` is true when the account postcode did not open the carrier's history and the postcode printed on the label is needed. Read-only.
+- `set_shipment_postcode`: sets that postcode (for example the one on the label) for one source and checks the delivery now; `postcode: null` removes it.
 
 Purchases without a tracking code yet ("Bought, no code yet" in the app):
 - `list_purchases`: the open purchases. Read-only.

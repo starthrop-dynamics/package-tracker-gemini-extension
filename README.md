@@ -12,6 +12,7 @@ The same tools as in Package Tracker for Claude and ChatGPT:
 - **Bought, no code yet** (`add_purchase`, `list_purchases`, `add_tracking_to_purchase`, `delete_purchase`): save an order before the shop sends the tracking code, and add the code when it arrives. The purchase becomes a tracked delivery.
 - **Organise** (`rename_shipment`, `archive_shipment`, `unarchive_shipment`, `delete_shipment`): the same as in the app; deleting asks first.
 - **Check now and carrier** (`refresh_shipment`, `confirm_carrier`, `reject_carrier`): check a delivery with its carrier now, or choose the right carrier.
+- **Postcode on the label** (`get_shipment_postcode_status`, `set_shipment_postcode`): when a carrier needs the recipient's postcode and it differs from yours, give the one on the label.
 - **My account** (`get_account`, `update_profile`, `get_address`, `update_address`, `update_preferences`, `get_plan`): see everything in one go, fix your name or phone, change your address and your notification settings, and see your plan.
 - **Connections** (`list_connections`, `start_connection`, `disconnect_connection`): connect Amazon, eBay, Mercado Livre, AliExpress, Outlook, Telegram and more — you approve on your phone or browser — or disconnect one (it asks first, and nothing you already have is deleted).
 

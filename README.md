@@ -12,6 +12,8 @@ The same tools as in Package Tracker for Claude and ChatGPT:
 - **Bought, no code yet** (`add_purchase`, `list_purchases`, `add_tracking_to_purchase`, `delete_purchase`): save an order before the shop sends the tracking code, and add the code when it arrives. The purchase becomes a tracked delivery.
 - **Organise** (`rename_shipment`, `archive_shipment`, `unarchive_shipment`, `delete_shipment`): the same as in the app; deleting asks first.
 - **Check now and carrier** (`refresh_shipment`, `confirm_carrier`, `reject_carrier`): check a delivery with its carrier now, or choose the right carrier.
+- **My account** (`get_account`, `update_profile`, `get_address`, `update_address`, `update_preferences`, `get_plan`): see everything in one go, fix your name or phone, change your address and your notification settings, and see your plan.
+- **Connections** (`list_connections`, `start_connection`, `disconnect_connection`): connect Amazon, eBay, Mercado Livre, AliExpress, Outlook, Telegram and more — you approve on your phone or browser — or disconnect one (it asks first, and nothing you already have is deleted).
 
 Try:
 
@@ -19,6 +21,7 @@ Try:
 - "What is the latest update on my AliExpress order?"
 - "Add the tracking numbers from this email: …"
 - "I bought an air fryer at El Corte Inglés; save it until the tracking code arrives."
+- "Connect my Amazon account." / "Update my address to …"
 
 ## Install
 
@@ -31,7 +34,7 @@ Restart Gemini CLI. The first time a tool is used, Package Tracker's sign-in ope
 When you connect, Package Tracker asks you to choose:
 
 - **Read** (required): your parcels' codes, names and statuses.
-- **Add** (optional): adding parcels, always after you confirm each request.
+- **Changes** (optional): adding parcels and changing your account, as in the app; adding parcels, deleting and disconnecting always ask first.
 
 Requires a Package Tracker account — [create one for free](https://package-tracker.starthrop.com/).
 
@@ -43,7 +46,7 @@ gemini mcp add --transport http package-tracker https://package-tracker.starthro
 
 ## Privacy
 
-The assistant sees only your own deliveries — never your addresses, contacts, documents or proof-of-delivery images. Your conversations are handled by Google under its own terms. See the [Package Tracker privacy policy](https://starthrop.com/en/package-tracker/privacy/) and [terms of use](https://starthrop.com/en/package-tracker/terms/).
+The assistant sees only your own account and deliveries — your profile, address, connections and settings when you ask — and never passwords, tokens of connected accounts, documents or proof-of-delivery images. Deleting the account stays in the app. Your conversations are handled by Google under its own terms. See the [Package Tracker privacy policy](https://starthrop.com/en/package-tracker/privacy/) and [terms of use](https://starthrop.com/en/package-tracker/terms/).
 
 To disconnect, open **Profile › Connections** in Package Tracker and choose **Disconnect**, or uninstall the extension with `gemini extensions uninstall package-tracker`.
 

@@ -1,7 +1,7 @@
 {
   "name": "package-tracker",
-  "version": "1.2.0",
-  "description": "Package Tracker by Starthrop Dynamics: your deliveries with status and full history, add tracking codes from a shipping email, save purchases that have no tracking code yet and add the code later, rename, archive, check now and confirm the carrier, the same as in the app.",
+  "version": "1.3.0",
+  "description": "Package Tracker by Starthrop Dynamics: your deliveries with status and full history, add tracking codes from a shipping email, save purchases that have no tracking code yet and add the code later, rename, archive, check now and confirm the carrier, and your whole account: profile, address, connections, preferences and plan, the same as in the app.",
   "mcpServers": {
     "package-tracker": {
       "httpUrl": "https://package-tracker.starthrop.com/mcp"

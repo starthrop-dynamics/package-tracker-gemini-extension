@@ -1,4 +1,4 @@
-# Package Tracker for Gemini CLI
+# Package Tracker · Starthrop
 
 Ask Gemini CLI about your parcels. This extension connects [Package Tracker](https://starthrop.com/en/package-tracker/) by Starthrop Dynamics — more than 1,100 carriers and national postal services in one tracking engine, in 39 languages, on [iPhone, iPad and Apple Watch](https://apps.apple.com/app/id6826937786), [Android](https://play.google.com/store/apps/details?id=com.starthrop.packagetracker), the web and the Chrome and Firefox extensions (the Edge extension once it leaves review, Apple TV and Apple Vision Pro coming soon) — to Gemini CLI through its remote MCP server.
 
@@ -34,10 +34,12 @@ Restart Gemini CLI. The first time a tool is used, Package Tracker's sign-in ope
 
 When you connect, Package Tracker asks you to choose:
 
-- **Read** (required): your parcels' codes, names and statuses.
-- **Changes** (optional): adding parcels and changing your account, as in the app; adding parcels, deleting and disconnecting always ask first.
+- **Read** (required): your parcels, purchases and account details (profile, address, connections and preferences).
+- **Changes** (optional): adding and organising parcels and updating your account (email, address, profile, preferences and connections) when you ask; actions such as disconnecting a connection always ask first.
 
 Requires a Package Tracker account — [create one for free](https://package-tracker.starthrop.com/).
+
+After an update, run `gemini extensions update package-tracker` and restart Gemini CLI to see the new tools (with the direct connection below, remove it and add it again).
 
 ### Without the extension
 

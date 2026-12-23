@@ -20,9 +20,10 @@ Purchases without a tracking code yet ("Bought, no code yet" in the app):
 - `delete_purchase`: two steps, like `delete_shipment`.
 
 The account (profile, address, connections, preferences and plan):
-- `get_account`: the whole account in one read: profile, address, connections, preferences (with the statistics and advertising choices in effect) and plan. Read-only; no passwords, tokens or secret addresses.
-- `get_address`, `list_connections`, `get_plan`: one part of it. Read-only. `get_plan` returns the plan and the app pages to subscribe or support Package Tracker; nothing is charged here.
+- `get_account`: the basic profile (name and email), or only the parts named in `include`: `profile`, `address`, `connections`, `preferences` (with the statistics and advertising choices in effect) and `plan`. Ask only for the parts the user's request needs. Read-only; no passwords, tokens or secret addresses.
+- `get_address`, `list_connections`, `get_plan`: one part of it. Read-only. `get_plan` returns the plan the user already has and its use.
 - `update_profile`: the name and the phone number (a new number is saved as not verified; the SMS verification happens in the app). The email address is not changed here.
+- `change_email`: tells the user where to change the email address, in Profile › Account in the app or on the web. It changes nothing and sends nothing; the new address and the confirmation code are entered only in the app, never in the conversation.
 - `update_address`: a new address; the previous one is kept as an earlier version.
 - `update_preferences`: push notifications (movements, delivery, problems), email alerts and the app settings (auto-archive delivered parcels, badge, sounds, vibration). Only the fields sent change.
 - `start_connection`: starts connecting a store (Amazon, eBay, Shopee, Mercado Livre, AliExpress, Allegro, …), Outlook or Telegram. It returns a link the user opens to approve, or the app page where that connection is made on the phone. Passwords never pass through the tools.

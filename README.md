@@ -1,6 +1,6 @@
 # Package Tracker · Starthrop
 
-Ask Gemini CLI about your parcels. This extension connects [Package Tracker](https://starthrop.com/en/package-tracker/) by Starthrop Dynamics — more than 1,100 carriers and national postal services in one tracking engine, in 39 languages, on [iPhone, iPad and Apple Watch](https://apps.apple.com/app/id6826937786), [Android](https://play.google.com/store/apps/details?id=com.starthrop.packagetracker), the web and the Chrome and Firefox extensions (the Edge extension once it leaves review, Apple TV and Apple Vision Pro coming soon) — to Gemini CLI through its remote MCP server.
+Ask Gemini CLI about your parcels. This extension connects [Package Tracker](https://starthrop.com/en/package-tracker/) by Starthrop Dynamics — more than 1,270 carriers and national postal services in one tracking engine, in 39 languages, on [iPhone, iPad, Apple Watch, Apple TV and Apple Vision Pro](https://apps.apple.com/app/id6826937786), [Android](https://play.google.com/store/apps/details?id=com.starthrop.packagetracker), the web and the Chrome, Edge and Firefox extensions — to Gemini CLI through its remote MCP server.
 
 ## What you can do
 
@@ -13,7 +13,7 @@ The same tools as in Package Tracker for Claude and ChatGPT:
 - **Organise** (`rename_shipment`, `archive_shipment`, `unarchive_shipment`, `delete_shipment`): the same as in the app; deleting asks first.
 - **Check now and carrier** (`refresh_shipment`, `confirm_carrier`, `reject_carrier`): check a delivery with its carrier now, or choose the right carrier.
 - **Postcode on the label** (`get_shipment_postcode_status`, `set_shipment_postcode`): when a carrier needs the recipient's postcode and it differs from yours, give the one on the label.
-- **My account** (`get_account`, `update_profile`, `get_address`, `update_address`, `update_preferences`, `get_plan`): see everything in one go, fix your name or phone, change your address and your notification settings, and see your plan.
+- **My account** (`get_account`, `update_profile`, `get_address`, `update_address`, `update_preferences`, `get_plan`): see your details, fix your name or phone, change your address and your notification settings, and see your plan. The email address is changed in the app; `change_email` tells you where.
 - **Connections** (`list_connections`, `start_connection`, `disconnect_connection`): connect Amazon, eBay, Mercado Livre, AliExpress, Outlook, Telegram and more — you approve on your phone or browser — or disconnect one (it asks first, and nothing you already have is deleted).
 
 Try:
@@ -35,7 +35,7 @@ Restart Gemini CLI. The first time a tool is used, Package Tracker's sign-in ope
 When you connect, Package Tracker asks you to choose:
 
 - **Read** (required): your parcels, purchases and account details (profile, address, connections and preferences).
-- **Changes** (optional): adding and organising parcels and updating your account (email, address, profile, preferences and connections) when you ask; actions such as disconnecting a connection always ask first.
+- **Changes** (optional): adding and organising parcels and updating your account (address, profile, preferences and connections) when you ask; actions such as disconnecting a connection always ask first.
 
 Requires a Package Tracker account — [create one for free](https://package-tracker.starthrop.com/).
 
